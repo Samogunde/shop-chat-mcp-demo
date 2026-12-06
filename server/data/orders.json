@@ -1,0 +1,7 @@
+[
+  { "id": "ORD-1001", "status": "processing", "placedOn": "2026-12-03", "items": [{ "productId": "P-107", "quantity": 1 }, { "productId": "P-108", "quantity": 2 }] },
+  { "id": "ORD-1002", "status": "shipped", "placedOn": "2026-11-29", "estimatedDelivery": "2026-12-09", "items": [{ "productId": "P-104", "quantity": 1 }] },
+  { "id": "ORD-1003", "status": "delivered", "placedOn": "2026-11-18", "estimatedDelivery": "2026-11-24", "items": [{ "productId": "P-110", "quantity": 1 }, { "productId": "P-112", "quantity": 1 }] },
+  { "id": "ORD-1004", "status": "processing", "placedOn": "2026-12-05", "items": [{ "productId": "P-101", "quantity": 4 }] },
+  { "id": "ORD-1005", "status": "cancelled", "placedOn": "2026-11-20", "items": [{ "productId": "P-109", "quantity": 1 }] }
+]

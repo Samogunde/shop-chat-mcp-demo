@@ -1,0 +1,14 @@
+[
+  { "id": "P-101", "name": "Stoneware Mug", "category": "kitchen", "price": 14.0, "stock": 40, "description": "350 ml glazed stoneware mug, dishwasher safe.", "tags": ["cup", "coffee", "tea"] },
+  { "id": "P-102", "name": "Bamboo Cutting Board", "category": "kitchen", "price": 22.5, "stock": 18, "description": "Large reversible board with a juice groove.", "tags": ["chopping", "wood"] },
+  { "id": "P-103", "name": "Glass Storage Jars", "category": "kitchen", "price": 19.0, "stock": 25, "description": "Set of three airtight jars with bamboo lids.", "tags": ["pantry", "container"] },
+  { "id": "P-104", "name": "Linen Throw Blanket", "category": "home", "price": 48.0, "stock": 12, "description": "Washed linen blend, 130 x 170 cm.", "tags": ["blanket", "sofa", "cozy"] },
+  { "id": "P-105", "name": "Soy Wax Candle", "category": "home", "price": 16.5, "stock": 60, "description": "Cedar and citrus scent, about 40 hours of burn time.", "tags": ["scented", "cedar"] },
+  { "id": "P-106", "name": "Terracotta Plant Pot", "category": "home", "price": 12.0, "stock": 35, "description": "Unglazed 20 cm pot with a drainage saucer.", "tags": ["planter", "garden", "clay"] },
+  { "id": "P-107", "name": "Adjustable Desk Lamp", "category": "office", "price": 34.0, "stock": 20, "description": "LED lamp with three brightness levels and a flexible neck.", "tags": ["light", "led", "workspace"] },
+  { "id": "P-108", "name": "Spiral Notebook", "category": "office", "price": 6.5, "stock": 100, "description": "A5 notebook, 120 pages of dotted paper.", "tags": ["paper", "journal", "notes"] },
+  { "id": "P-109", "name": "Wireless Mouse", "category": "office", "price": 24.0, "stock": 15, "description": "Quiet-click mouse with a USB receiver.", "tags": ["computer", "usb", "desk"] },
+  { "id": "P-110", "name": "Insulated Water Bottle", "category": "outdoor", "price": 27.0, "stock": 30, "description": "750 ml stainless steel bottle, keeps drinks cold for 24 hours.", "tags": ["flask", "hiking", "steel"] },
+  { "id": "P-111", "name": "Packable Daypack", "category": "outdoor", "price": 39.0, "stock": 10, "description": "18 litre backpack that folds into its own pocket.", "tags": ["backpack", "hiking", "travel"] },
+  { "id": "P-112", "name": "Canvas Tote Bag", "category": "accessories", "price": 18.0, "stock": 45, "description": "Heavy cotton canvas with an inner zip pocket.", "tags": ["bag", "shopping", "cotton"] }
+]

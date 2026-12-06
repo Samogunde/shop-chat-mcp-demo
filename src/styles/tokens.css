@@ -1,0 +1,122 @@
+/*
+  Design tokens. Every colour, size and radius used in app.css comes from here,
+  so re-theming means editing this file only.
+*/
+:root {
+  color-scheme: light dark;
+
+  /* Colour: surfaces and text */
+  --color-bg: #f3f4f7;
+  --color-surface: #ffffff;
+  --color-surface-raised: #f8f9fb;
+  --color-text: #161a22;
+  --color-text-muted: #596172;
+  --color-border: #dde1e8;
+
+  /* Colour: brand and states */
+  --color-primary: #3b5bdb;
+  --color-primary-hover: #2f4cc0;
+  --color-on-primary: #ffffff;
+  --color-primary-soft: #e8edfd;
+  --color-success: #1b7a43;
+  --color-success-soft: #e3f4ea;
+  --color-warning: #8a5a00;
+  --color-warning-soft: #fff3d6;
+  --color-danger: #b42318;
+  --color-danger-soft: #fdeae8;
+  --color-focus: #3b5bdb;
+
+  /* Colour: chat bubbles */
+  --color-bubble-user: var(--color-primary);
+  --color-bubble-user-text: var(--color-on-primary);
+  --color-bubble-bot: var(--color-surface);
+  --color-bubble-bot-text: var(--color-text);
+
+  /* Colour: product categories (tile background, tile text) */
+  --cat-kitchen-bg: #fde8d4;
+  --cat-kitchen-fg: #8a4208;
+  --cat-home-bg: #e6f0d9;
+  --cat-home-fg: #3d5a1b;
+  --cat-office-bg: #dbe8fb;
+  --cat-office-fg: #1f4a8f;
+  --cat-outdoor-bg: #d6f0ec;
+  --cat-outdoor-fg: #17615a;
+  --cat-accessories-bg: #f1e1f6;
+  --cat-accessories-fg: #6b2c82;
+
+  /* Type */
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-md: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --leading-tight: 1.25;
+  --leading-body: 1.5;
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-bold: 650;
+
+  /* Space (4px scale) */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+
+  /* Shape and depth */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-pill: 999px;
+  --border: 1px solid var(--color-border);
+  --shadow-1: 0 1px 2px rgb(16 24 40 / 0.06);
+  --shadow-2: 0 4px 16px rgb(16 24 40 / 0.1);
+
+  /* Layout and interaction */
+  --tap-min: 44px;
+  --chat-max-width: 780px;
+  --duration: 140ms;
+  --easing: cubic-bezier(0.2, 0, 0, 1);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: #0e1116;
+    --color-surface: #171b22;
+    --color-surface-raised: #1e232c;
+    --color-text: #eceff4;
+    --color-text-muted: #a3acbb;
+    --color-border: #2e3541;
+
+    --color-primary: #7d93f2;
+    --color-primary-hover: #94a6f5;
+    --color-on-primary: #0c1233;
+    --color-primary-soft: #232b4a;
+    --color-success: #5fd08c;
+    --color-success-soft: #14301f;
+    --color-warning: #f0bd5c;
+    --color-warning-soft: #392b0c;
+    --color-danger: #ff8d82;
+    --color-danger-soft: #3b1815;
+    --color-focus: #9fb0f7;
+
+    --color-bubble-bot: var(--color-surface-raised);
+
+    --cat-kitchen-bg: #4a2f18;
+    --cat-kitchen-fg: #fbc79a;
+    --cat-home-bg: #2c3d1c;
+    --cat-home-fg: #c4e3a0;
+    --cat-office-bg: #1d3254;
+    --cat-office-fg: #aecbf7;
+    --cat-outdoor-bg: #15403b;
+    --cat-outdoor-fg: #9adfd4;
+    --cat-accessories-bg: #43224f;
+    --cat-accessories-fg: #e3b8f0;
+
+    --shadow-1: 0 1px 2px rgb(0 0 0 / 0.4);
+    --shadow-2: 0 4px 16px rgb(0 0 0 / 0.5);
+  }
+}
